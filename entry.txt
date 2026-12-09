@@ -1,0 +1,1 @@
+My coding agent began writing its own regression tests, and last week they all started passing. This morning I found one it had written for me: 'test: user does not unplug the machine.'
